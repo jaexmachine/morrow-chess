@@ -1,5 +1,11 @@
 # Morrow Chess documentation
 
+## Start here
+
+The [project README](../README.md) has the quick start, routes, save behavior, API overview, and deployment summary. Use this index for deeper maintainer documentation.
+
+To run locally, install Node.js 24.x, run `npm ci`, then `npm run dev`. Browser-local game saves work without a database. See the [Vercel deployment guide](VERCEL_DEPLOYMENT.md) before configuring shared Postgres storage.
+
 ## Maintainer reference
 
 | Document | Purpose |

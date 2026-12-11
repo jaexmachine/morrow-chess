@@ -91,7 +91,7 @@
 .board-graphic { position: relative; width: min(100%, 470px); aspect-ratio: 1; display: grid; grid-template-columns: repeat(8,1fr); grid-template-rows: repeat(8,1fr); border: 1px solid #737370; touch-action: none; container-type: inline-size; }
 .board-graphic>span { background: #ececea; }
 .board-graphic>span.is-dark { background: #111; }
-.board-pawn { position: absolute; z-index: 2; width: 16%; height: 16%; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: #f5f5f3; font: 700 clamp(32px, 12cqw, 72px)/1 Georgia, serif; text-shadow: 2px 2px 0 #080808, 4px 4px 0 #888; cursor: grab; user-select: none; touch-action: none; transform: translate(-50%, -50%); transition: left .12s ease-out, top .12s ease-out, transform .16s ease-out; }
+.board-pawn { position: absolute; z-index: 2; width: 22%; height: 22%; display: grid; place-items: center; padding: 0; border: 0; background: transparent; color: #f5f5f3; font: 700 clamp(40px, 19cqw, 108px)/1 Georgia, serif; text-shadow: 2px 2px 0 #080808, 4px 4px 0 #888; cursor: grab; user-select: none; touch-action: none; transform: translate(-50%, -50%); transition: left .12s ease-out, top .12s ease-out, transform .16s ease-out; }
 .board-pawn>span { display: block; transform: scale(1.12); }
 .board-pawn:hover { transform: translate(-50%, -50%) scale(1.08); }
 .board-pawn:focus-visible { outline: 2px solid var(--morrow-accent); outline-offset: -4px; filter: drop-shadow(0 0 5px rgba(198,245,69,.8)); }

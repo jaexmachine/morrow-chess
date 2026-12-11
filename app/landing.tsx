@@ -105,7 +105,7 @@ function PracticeBoard() {
   const [position, setPosition] = useState({ x: 50, y: 50 });
   const [dragging, setDragging] = useState(false);
   const files = "abcdefgh";
-  const pawnRadius = 8;
+  const pawnRadius = 12;
 
   function moveToPointer(clientX: number, clientY: number) {
     const bounds = boardRef.current?.getBoundingClientRect();
